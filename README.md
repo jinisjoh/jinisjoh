@@ -1,4 +1,4 @@
-![Seojin (Jini) Oh: Industrial Engineering, Data Science, Program Management](banner.png)
+![Seojin (Jini) Oh: Industrial Engineering, Data Science, Program Management](banner.gif)
 
 ## Hi, I'm Jini 👋
 
