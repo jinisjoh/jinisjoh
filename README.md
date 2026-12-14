@@ -24,12 +24,6 @@ Honors College, focused on program management, reporting, and workflow automatio
 - A Python report with Green/Yellow/Red health rules
 - 30 pytest tests run by GitHub Actions
 
-## 📂 More Work
-
-- [Arizona Market Entry](https://drive.google.com/file/d/1fpbBlbdTBiwgmCQMCNRj_ndiPMNjAh4_/view?usp=drive_link): operating model and Year 1 budget for Iconnics (client project)
-- [NVIDIA Opportunity-to-Cash Analysis](https://drive.google.com/file/d/1y3H9anvVtLAivDQfY7yGuB7BcxwQzgCd/view?usp=drive_link): independent study using public sources
-- [AI Data Center Growth & Food Insecurity](https://drive.google.com/file/d/1l-OhyhV6BLfm7uWBTXtlx1eS_M0Dwf3M/view?usp=sharing): ASU FURI research
-
 ## 🛠️ Tools
 
 **Program management**
