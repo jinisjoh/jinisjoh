@@ -10,7 +10,7 @@ Honors College, focused on program management, reporting, and workflow automatio
 
 - **Intel:** cut manual processing by about 50% with AI-assisted PowerShell workflows
 - **Leadership:** IISE President at ASU, leading a 180+ member chapter
-- **Certifications:** CSM · CSPO · Six Sigma Green Belt
+- **Certifications & Training:** CSM · CSPO · Six Sigma Green Belt · Google AI Professional Certificate · NVIDIA DLI (Agentic AI)
 
 ## 🚀 Featured Project
 
