@@ -9,7 +9,7 @@ Honors College, focused on program management, reporting, and workflow automatio
 ## 📌 Highlights
 
 - **Intel:** cut manual processing by about 50% with AI-assisted PowerShell workflows
-- **Leadership:** IISE President at ASU, SASE Director of Strategic Communications, WiSTEM Marketing Director, Google Student Ambassador (Incoming)
+- **Leadership:** IISE President at ASU, SASE Director of Strategic Communications, WiSTEM Marketing Director, incoming GSA (Gemini)
 - **Certifications & Training:** CSM · CSPO · Six Sigma Green Belt · Google AI Professional Certificate · NVIDIA DLI (Agentic AI)
 
 ## 🚀 Featured Project
