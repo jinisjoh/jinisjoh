@@ -53,8 +53,11 @@ Baking, figure skating, and discovering new music.
 
 ## 🤝 Let's Connect
 
-[LinkedIn](https://linkedin.com/in/seojinoh) ·
-[Email](mailto:jinisjoh@gmail.com)
+<a href="https://app.notion.com/p/Jini-s-Portfolio-4355177c7e21806e96f6c2ea94ebf6be"><img src="https://skillicons.dev/icons?i=notion" height="28" align="center" alt=""> Portfolio</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/seojinoh"><img src="https://skillicons.dev/icons?i=linkedin" height="28" align="center" alt=""> LinkedIn</a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:jinisjoh@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="28" align="center" alt=""> Email</a>
 <!--
 **jinisjoh/jinisjoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
