@@ -1,6 +1,6 @@
 ![Seojin (Jini) Oh: Industrial Engineering, Data Science, Program Management](banner1.gif)
 
-## ![Hi, I'm Jini 👋](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1500&color=14B8A6&vCenter=true&width=500&height=40&lines=Hi%2C+I%27m+Jini+%F0%9F%91%8B)
+## ## ![Hi, I'm Jini](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1500&color=14B8A6&vCenter=true&width=215&height=40&lines=Hi%2C+I%27m+Jini) <img src="wave.png" width="32" alt="👋">
 
 I turn scattered work into clear processes and status people can trust.
 I'm an Industrial Engineering junior (Data Science minor) at ASU's Barrett
