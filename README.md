@@ -21,7 +21,6 @@ Confluence · Jira · Power BI · Tableau
 CSM · CSPO · Six Sigma Green Belt
 
 ## Connect
-[Portfolio](https://app.notion.com/p/Jini-s-Portfolio-4355177c7e21806e96f6c2ea94ebf6be) ·
 [LinkedIn](https://linkedin.com/in/seojinoh) ·
 [Email](mailto:jinisjoh@gmail.com)
 <!--
