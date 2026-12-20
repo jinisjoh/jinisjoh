@@ -4,13 +4,13 @@
 
 I turn scattered work into clear processes and status people can trust.
 I'm an Industrial Engineering junior (Data Science minor) at ASU's Barrett
-Honors College, focused on program management, reporting, and workflow automation.
+Honors College, focused on product & program management, reporting, and AI workflow automation.
 
 ## 📌 Highlights
 
-- **Intel:** cut manual processing by about 50% with AI-assisted PowerShell workflows
-- **Leadership:** IISE President at ASU, SASE Director of Creative Strategy, WiSTEM Marketing Director, incoming GSA (Gemini)
-- **Certifications & Training:** CSM · CSPO · Six Sigma Green Belt · Google PM · Google AI Professional · NVIDIA DLI (Agentic AI)
+- **Intel:** cut manual processing by about 50% with AI-assisted PowerShell workflows; analyzed 200+ operational records
+- **Leadership:** IISE President (180+ members), WiSTEM Marketing Director, SASE Director of Creative Strategy; incoming Google Student Ambassador
+- **Certifications & Training:** CSM, CSPO, Six Sigma Green Belt, Google Project Management, Google AI Professional, Tableau BI Analyst, NVIDIA DLI (Agentic AI)
 
 ## 🚀 Featured Project
 
